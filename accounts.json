@@ -1,0 +1,38 @@
+{
+  "aldifirmanto0202@gmail.com": {
+    "email": "aldifirmanto0202@gmail.com",
+    "password": "Gantiakun123$",
+    "uid": "sN1f7Hhifcah2eUnwot0RVvHTZn1",
+    "idToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjZhYzkwNDdmNjcxMmZjZDVjZjY3YTMzMDc5NDFkOWZhNDIyODM5NTUiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vbG9hZGVkLTkzMTg5IiwiYXVkIjoibG9hZGVkLTkzMTg5IiwiYXV0aF90aW1lIjoxNzg3MTUzMjUyLCJ1c2VyX2lkIjoic04xZjdIaGlmY2FoMmVVbndvdDBSVnZIVFpuMSIsInN1YiI6InNOMWY3SGhpZmNhaDJlVW53b3QwUlZ2SFRabjEiLCJpYXQiOjE3ODczMjAzOTEsImV4cCI6MTc4NzMyMzk5MSwiZW1haWwiOiJhbGRpZmlybWFudG8wMjAyQGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7ImVtYWlsIjpbImFsZGlmaXJtYW50bzAyMDJAZ21haWwuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.ZAKx7pr092izkx1_FMleSv5jhSNsKMTZEz0Pq-CCdWc5pYRPcIgSUYTTcjKf242EXxHkuhb9L4Mda1s8y-EI_sRuu1jp3rm5r1mTcM-hnTVXnRNSizId9uxzR30J2UgrajMZYYZegnu1s3Yje36LLP_N2bJULzTW8fmiPj_BrgD6M9e4NTSaIbJpsh53BiNd0h3OC2r2jmm9iHFQzbzqx2o_viXi5RxVhZ1LGTVJ7qO7AFAkK977pHLj2-iUvucAMK6AFOMRcLu1bWecbQ18zrBYtYUcmrpaxbAQdxcWwjcX1Gj7Wm_4e_p41-1I61boc2iAjzOECd8wT4VCW4GQLg",
+    "refreshToken": "AMf-vBwvAwmy5kZ4mV71KF7Jf6bmhlEKUapZDM8_TtP6C_3UiWqnfh7E29Jm_AFySa5QOZgbOykXizAj8hRA5xULH4HDlh38FbLakxeKbfkmI5r6O6_O5nUyML0JwQDd1ZVEMJtTRkJiVAKOi1z453ViNQpIBlKRZSC6xZyFr7tXy28atycEnWWVK6_nzMwXMpkqe9yhCPrRUturxZoivPEU8V4Oftb9XQ",
+    "expiresIn": "3600",
+    "expires_at": 1787323991.2583303,
+    "fingerprint": {
+      "blingdeviceguid": "1XrwLzlaFpmhbEmTxnn3mAH7dT0Y",
+      "appdeviceguid": "607fd1e6-92fe-471c-8169-9db847aec16b",
+      "appsetid": "8db9e2d0-fa3f-4502-ad82-19805e913f31",
+      "adjustid": "f94a6cd82eaa9f5da53d1062543b4e70",
+      "advertid": "8b87a073-3eda-4f0b-880c-ff8fad5a2cfd",
+      "instanceId": "",
+      "user_pseudo_id": "367c52f540f056ab764421a267b48632"
+    }
+  },
+  "aldilatalpoz12@gmail.com": {
+    "email": "aldilatalpoz12@gmail.com",
+    "password": "Gantiakun123$",
+    "uid": "mpdHUwJG1DVHBbq6T6begx6UZfh1",
+    "idToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjZhYzkwNDdmNjcxMmZjZDVjZjY3YTMzMDc5NDFkOWZhNDIyODM5NTUiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vbG9hZGVkLTkzMTg5IiwiYXVkIjoibG9hZGVkLTkzMTg5IiwiYXV0aF90aW1lIjoxNzg3MjE5ODY3LCJ1c2VyX2lkIjoibXBkSFV3SkcxRFZIQmJxNlQ2YmVneDZVWmZoMSIsInN1YiI6Im1wZEhVd0pHMURWSEJicTZUNmJlZ3g2VVpmaDEiLCJpYXQiOjE3ODczMjAzOTEsImV4cCI6MTc4NzMyMzk5MSwiZW1haWwiOiJhbGRpbGF0YWxwb3oxMkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImZpcmViYXNlIjp7ImlkZW50aXRpZXMiOnsiZW1haWwiOlsiYWxkaWxhdGFscG96MTJAZ21haWwuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.sFDWIwgtFHyAdyrHsWphoMLsn6SD0x7w34eFFq0qaRNy9ABT3XlGTx1FgGLPAK0FUen0JBF4unW6GZWu65z6HOrj2AvOe6RU_JAvjukCyOch0zYaNf1QF4IzB_zaIRO61dQNDRP0wSYta83D-zL0iaDw3vByo3F6zGtXnecu6xiBRz0UfjXPYQ_l5133_KxuVQi-nIGCoGUn4L0d8P3K4v9-IUryrx--7mBb4CzJORO_WHvp6LwQLjZTn880Rfdm1rLaZqNbyiNlSNSVR8id-IL1qkV_XasPXbF4QzW3jJ-Rz-kiCBzhcENwlDEQANfVn16uWk-xKUrmrsoynoSnZg",
+    "refreshToken": "AMf-vBwjC8O34gfKtOslu88SQglFL0M7l3SLrNR0R9530h138JLfjCZouRYpVa4GIsyh213XxpBqthuEAuViSmlLxnKs30G1WO9dgkoVeWmFy5X8XmEZ8vVGrnsxJwzXwCWaOQwi9L6PNUl2NV_1i5wYcyeeT39qHdNrylrmNU5TH-HLf4jSn9-p8LLYm4Ek3Dz1YiPZzmEDrlE0pBgZSEFTaVd7P1LYPw",
+    "expiresIn": "3600",
+    "expires_at": 1787323991.272143,
+    "fingerprint": {
+      "blingdeviceguid": "l7EoAYhVIZHhNbgYmHD9sDqGycFU",
+      "appdeviceguid": "b042e14a-0736-4a74-961f-28256eeb3cf1",
+      "appsetid": "2817602d-94ca-49f2-bbb3-fa504f110517",
+      "adjustid": "4ae25c0457770a5e444123659740189b",
+      "advertid": "b95f6cb7-904e-498c-9d0b-9987d36eb95b",
+      "instanceId": "",
+      "user_pseudo_id": "418936c3c487c3f6627934f4d894aa9f"
+    }
+  }
+}
